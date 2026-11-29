@@ -1,0 +1,12 @@
+{
+  "name": "法律咨询专家系统",
+  "short_name": "法律咨询专家",
+  "description": "劳动争议 · 消费维权 · 婚姻家庭 · 交通事故 · 25+ 产生式规则",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1a1208",
+  "theme_color": "#ffb454",
+  "lang": "zh-CN",
+  "icons": []
+}
